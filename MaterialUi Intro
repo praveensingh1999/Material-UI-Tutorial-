@@ -1,0 +1,14 @@
+                                        Material UI
+    ===============================================================================================
+
+    Material UI is an open-source React component library that implements Google's Material Design. It's comprehensive and can be used in production out of the box.
+
+    command to install
+===========================
+npm install @mui/material @emotion/react @emotion/styled
+npm install @mui/icons-material @mui/material @emotion/react @emotion/styled
+
+
+The Button comes with three variants: text (default), contained, and outlined.
+
+
